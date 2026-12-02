@@ -1,1 +1,3 @@
-# Collaborative-GitHub-Workflow
+COOL COMSCI COLLABORATORS (CCC)
+
+SECTION 1.0: [placeholder]
